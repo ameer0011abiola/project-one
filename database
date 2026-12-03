@@ -1,0 +1,13 @@
+Project ONE Database
+  This folder will contain database design and documentation.
+  Planned database: PostgreSQL.
+
+    Key areas:
+-User accounts
+-Business profile 
+-Verification categories
+-Customer requests
+-Audit logs
+
+Security:
+Business data must remain isolated according to approved roles and permission 
