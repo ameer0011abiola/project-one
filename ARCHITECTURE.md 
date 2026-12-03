@@ -1,0 +1,184 @@
+
+PROJECT ONE – SYSTEM ARCHITECTURE
+
+1. Introduction
+
+Project ONE is a unified digital platform designed to connect customers with local businesses, professional service providers, healthcare resources and transportation services.
+
+The platform will be developed as a scalable ecosystem with independent business workspaces and secure customer access.
+
+2. System Components
+
+The system will consist of the following major components:
+
+A. Customer Application
+
+Customers will be able to:
+- Create and manage accounts.
+- Discover available businesses and services.
+- Search for products and service providers.
+- Submit service requests.
+- Make bookings.
+- Access transportation services.
+- View order and booking history.
+- Manage their profiles.
+
+B. Business Application
+
+Approved businesses will have access to tools appropriate to their approved business category.
+
+Business categories will include:
+
+1. Merchants and local commerce.
+2. Professional service providers.
+3. Healthcare businesses.
+4. Transportation providers.
+
+Each approved business must have:
+- A separate business profile.
+- Its own workspace.
+- Category-specific permissions.
+- Its own business data.
+- Verification and approval status.
+
+C. Backend System
+
+The backend will manage:
+- Authentication.
+- User management.
+- Business registration.
+- Business verification.
+- Role-based access control.
+- Customer requests.
+- Bookings and orders.
+- Notifications.
+- Data access restrictions.
+- Audit logging.
+
+All security permissions must be enforced on the backend.
+
+D. Database
+
+The database will store and manage:
+- User accounts.
+- Customer profiles.
+- Business profiles.
+- Business categories.
+- Verification records.
+- Products and services.
+- Orders and bookings.
+- Transportation records.
+- Audit logs.
+
+Business records must be associated with the correct business account and protected from unauthorized access.
+
+3. Business Category Separation
+
+Project ONE must enforce strict separation between business categories.
+
+Examples:
+
+- A plumber must not automatically access merchant product-management tools.
+- A merchant must not automatically access service-provider booking management.
+- A pharmacy must only access authorized healthcare-related business functions.
+- A transport provider must only access authorized transportation functions.
+
+A person owning multiple legitimate businesses must submit separate applications and receive separate approvals and workspaces for each business.
+
+4. User Roles and Permissions
+
+The platform will distinguish between:
+
+- Customers.
+- Business owners.
+- Business managers.
+- Authorized business staff.
+- Platform administrators.
+
+Permissions must be assigned according to verified roles and approved business categories.
+
+Customer access must remain separate from business-management permissions.
+
+5. Security Architecture
+
+Security is a fundamental requirement.
+
+The system must implement:
+
+- Secure authentication.
+- Backend-enforced role-based access control.
+- Business-category separation.
+- Business-level data isolation.
+- Input validation.
+- Secure database access.
+- Audit logs.
+- Protected administrative operations.
+- Appropriate protection of customer information.
+
+Frontend restrictions alone must never be treated as sufficient security.
+
+6. Technology Stack
+
+Initial proposed technologies:
+
+Frontend
+- React
+- TypeScript
+- Responsive mobile-first interface.
+
+Backend
+- Python
+- FastAPI.
+
+Database
+- PostgreSQL.
+
+Development and Version Control
+- GitHub.
+- Cloud-based development environment.
+
+These technologies remain proposed choices and will be validated before implementation.
+
+7. System Communication
+
+The frontend applications will communicate with the backend through secure APIs.
+
+The backend will validate requests, enforce permissions and communicate with the database.
+
+External services may be integrated when required.
+
+8. Development Strategy
+
+Development will take place in stages:
+
+Phase 1: Project foundation and architecture.
+
+Phase 2: User registration and authentication.
+
+Phase 3: Business registration and verification.
+
+Phase 4: Role-based access control and business workspaces.
+
+Phase 5: Initial customer-facing marketplace.
+
+Phase 6: Orders, bookings and service requests.
+
+Phase 7: Additional business categories and integrations.
+
+Phase 8: Testing, security review and deployment.
+
+9. Scalability
+
+The architecture must support future expansion into additional Nigerian cities and other countries.
+
+New services must be introduced without compromising existing business-category separation or customer data protection.
+
+10. Core Development Principle
+
+Project ONE must be developed with security, reliability, usability, scalability and proper business data isolation as fundamental requirements.
+
+The platform must grow gradually, with each development phase properly designed, implemented and tested.
+
+Project Status
+
+Architecture documentation and foundation planning.
