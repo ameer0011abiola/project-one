@@ -1,0 +1,13 @@
+Project ONE Backend 
+This folder will contain the server-side code.
+Planned technology:
+-Python
+-FastAPI
+-PostgreSQL
+
+Core responsibilities:
+-User authentication
+-Business verification 
+-Role-based access control
+-Secure data management
+-Customer requests and bookings
